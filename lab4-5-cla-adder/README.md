@@ -6,10 +6,5 @@ Each bit gets a generate signal (A AND B) and a propagate signal (A XOR B) from 
 
 ## Testing
 - Lab 4: two directed cases in simulation (4+5=9 and 9+11+carry 1=21), also run on the board.
-- Lab 5: a self-checking testbench and a vector-file testbench that reads `test_vectors.tv` and counts mismatches. The vector run reported 4 tests with 0 errors.
+- Lab 5: a self-checking testbench (`self_check_tb.v`) and a vector-file testbench (`testVec_tb.v`) that reads `test_vector.tv` and counts mismatches. The vector run reports 4 tests with 0 errors, and the self-checking run prints no failures.
 - I also checked all 512 combinations of A, B and carry in separately, and every sum, carry out, group propagate and group generate came out right.
-
-## Limits
-4 bits only. The lab's own testbenches used a few directed cases.
-
-The Lab 5 testbench sources are not yet in this folder.
